@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300italic,700,700italic">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/milligram/1.4.1/milligram.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<link rel="stylesheet" href="style.css">
+
+<script src="script.js"> 
+</script>
+
+</head>
+<body>
+    <header>
+        <div class="container">
+        <h1>My favourite movies to watch  <i class="fa-solid fa-hand-spock"></i></h1>
+        <div class="column"></div>
+        </div>
+    </header>
+    <main>
+    <div class="row">
+        <div class="column">
+        <div class="container">
+        <h2><i class="fa-solid fa-clapperboard"></i>  Titles</h2>
+        <ul id= "li">
+            <li><input type="checkbox"> Przykład tytuł </input> </li>
+            <li><input type="checkbox"> Przykład tytuł </input> </li>
+            <li><input type="checkbox"> Przykład tytuł </input> </li>
+        </ul>
+        <button onclick = "Delete()"> <i class="fa-solid fa-trash-can"></i>  Delete selected</button>
+        </div>
+        </div>
+        <br>
+    <div class="row">
+        <div class="column">
+         <h3><i class="fa-solid fa-plus"></i>  Add movie</h3>
+         Title: <input type="text" id="inputTitle"></input> <br>
+         Year: <input type = "text" id="inputYear"></input> <br>
+         Actors: <input type = "text" id="inputActors"></input> <br>
+         <br>
+         <button onclick="addMovie()"><i class="fa-solid fa-circle-plus"></i> Add</button>
+        </div>
+        </div>
+    </div>
+    </main>
+    <footer>
+        <div class="container">
+        <hr>
+        <p> My Movie Database. All rights reserved. </p>
+        </div>
+    </footer>
+</body>
+</html>
